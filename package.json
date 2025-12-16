@@ -16,7 +16,7 @@
     "@auth/prisma-adapter": "^2.8.0",
     "@clerk/nextjs": "^6.12.8",
     "@prisma/client": "^6.5.0",
-    "next": "15.2.3",
+    "next": "15.2.8",
     "next-auth": "^5.0.0-beta.25",
     "nodemailer": "^6.10.0",
     "prisma": "^6.5.0",
